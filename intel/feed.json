@@ -1,8 +1,24 @@
 {
-  "updated": "2026-11-28T03:20:25Z",
-  "checked": "2026-11-28T03:20:25Z",
+  "updated": "2026-11-30T02:44:42Z",
+  "checked": "2026-11-30T02:44:42Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release",
+      "url": "https://isc.sans.edu/diary/rss/33542",
+      "date": "2026-11-29",
+      "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes."
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Backdoored PHP Obfuscator",
+      "url": "https://isc.sans.edu/diary/rss/33556",
+      "date": "2026-11-29",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org…"
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -52,14 +68,6 @@
       "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related…"
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Scanning from Subnet 109.160.32.0/24",
-      "url": "https://isc.sans.edu/diary/rss/33550",
-      "date": "2026-11-24",
-      "summary": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this…"
-    },
-    {
       "source": "unit42",
       "label": "unit 42",
       "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
@@ -90,14 +98,6 @@
       "url": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
       "date": "2026-11-23",
       "summary": "AlertZero works your alert queue in the background and nothing consequential it proposes runs until you approve it. 9.6 also brings entity resolution, MITRE ATLAS mappings, 143 AI detection rules, and Linux ransomware…"
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "23rd November – Threat Intelligence Report",
-      "url": "https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/",
-      "date": "2026-11-23",
-      "summary": "The FBI has reportedly experienced a second cyber incident in recent months, this time targeting its National Crime Information Center (NCIC). The database shares records on fugitives, warrants, criminal histories, and…"
     },
     {
       "source": "gti",
