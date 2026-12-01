@@ -1,39 +1,63 @@
 {
-  "updated": "2026-11-30T02:44:42Z",
-  "checked": "2026-11-30T02:44:42Z",
+  "updated": "2026-12-01T09:57:41Z",
+  "checked": "2026-12-01T09:57:41Z",
   "failed": [],
   "items": [
     {
       "source": "isc",
       "label": "sans isc",
-      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "date": "2026-11-29",
-      "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes."
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "date": "2026-12-01",
+      "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers – whether in the form of identification of vulnerabilities in the…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability (CVE-2026-61500)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "date": "2026-11-30",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "date": "2026-11-30",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…"
     },
     {
       "source": "isc",
       "label": "sans isc",
       "title": "Backdoored PHP Obfuscator",
       "url": "https://isc.sans.edu/diary/rss/33556",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org…"
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "date": "2026-11-27",
-      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of…"
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "date": "2026-11-30",
+      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS)."
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "OSGeo GeoServer Incorrect Authorization Vulnerability (CVE-2026-129243)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "date": "2026-11-27",
-      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a…"
+      "source": "checkpoint",
+      "label": "check point",
+      "title": "30th November – Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
+      "date": "2026-11-30",
+      "summary": "The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially…"
+    },
+    {
+      "source": "sentinel",
+      "label": "sentinellabs",
+      "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+      "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+      "date": "2026-11-30",
+      "summary": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures."
     },
     {
       "source": "talos",
@@ -68,28 +92,12 @@
       "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related…"
     },
     {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-      "date": "2026-11-24",
-      "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance."
-    },
-    {
       "source": "checkpoint",
       "label": "check point",
       "title": "Volant Manticore: Flying Under the Radar",
       "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
       "date": "2026-11-24",
       "summary": "Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a Cyprus-based…"
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "AlertZero in Elastic Security: Every alert answered. Every decision yours",
-      "url": "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers",
-      "date": "2026-11-23",
-      "summary": "Agents triage alerts, hunt threats, tune noisy rules and reconstruct what happened on a host. Each hands you a proposed action with the evidence behind it, and you set how far it goes alone and which model it uses."
     },
     {
       "source": "elastic",
@@ -106,14 +114,6 @@
       "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
       "date": "2026-11-19",
       "summary": "Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a…"
-    },
-    {
-      "source": "sentinel",
-      "label": "sentinellabs",
-      "title": "LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",
-      "url": "https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/",
-      "date": "2026-11-18",
-      "summary": "ICRC’s Mauro Vignati argues AI guardrails can’t fix a deeper problem: a 70-year-old distribution model now applied to dual-use cognitive capabilities."
     },
     {
       "source": "acsc",
