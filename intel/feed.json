@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-01T09:57:41Z",
-  "checked": "2026-12-01T09:57:41Z",
+  "updated": "2026-12-02T16:50:06Z",
+  "checked": "2026-12-02T16:50:06Z",
   "failed": [],
   "items": [
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "date": "2026-12-02",
+      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+      "url": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
+      "date": "2026-12-02",
+      "summary": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look."
+    },
+    {
+      "source": "sentinel",
+      "label": "sentinellabs",
+      "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+      "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
+      "date": "2026-12-02",
+      "summary": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China."
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "A few words about Johannes and the Internet Storm Center",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "date": "2026-12-01",
+      "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series…"
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -10,6 +42,30 @@
       "url": "https://isc.sans.edu/diary/rss/33562",
       "date": "2026-12-01",
       "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers – whether in the form of identification of vulnerabilities in the…"
+    },
+    {
+      "source": "talos",
+      "label": "talos",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "date": "2026-12-01",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance."
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "A Tipping Point: Incident Response and This Moment in Cybersecurity",
+      "url": "https://unit42.paloaltonetworks.com/black-october/",
+      "date": "2026-12-01",
+      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "date": "2026-12-01",
+      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity."
     },
     {
       "source": "kev",
@@ -26,22 +82,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
       "date": "2026-11-30",
       "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Backdoored PHP Obfuscator",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "date": "2026-11-30",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org…"
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "date": "2026-11-30",
-      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS)."
     },
     {
       "source": "checkpoint",
@@ -66,46 +106,6 @@
       "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
       "date": "2026-11-25",
       "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors)."
-    },
-    {
-      "source": "talos",
-      "label": "talos",
-      "title": "Securing Grandma's groceries with Pierre Cadieux",
-      "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-      "date": "2026-11-25",
-      "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security."
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-      "date": "2026-11-25",
-      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams."
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "date": "2026-11-25",
-      "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related…"
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "Volant Manticore: Flying Under the Radar",
-      "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
-      "date": "2026-11-24",
-      "summary": "Key Points Introduction Check Point Research is tracking a previously undocumented Iran-nexus threat group who we named Volant Manticore. What started in July 2026 as a single backdoor delivered to a Cyprus-based…"
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "Press play on Elastic Security 9.6, banger after banger",
-      "url": "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights",
-      "date": "2026-11-23",
-      "summary": "AlertZero works your alert queue in the background and nothing consequential it proposes runs until you approve it. 9.6 also brings entity resolution, MITRE ATLAS mappings, 143 AI detection rules, and Linux ransomware…"
     },
     {
       "source": "gti",
