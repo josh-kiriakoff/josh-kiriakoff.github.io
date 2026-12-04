@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T21:00:14Z",
-  "checked": "2026-12-03T21:00:14Z",
+  "updated": "2026-12-04T10:41:06Z",
+  "checked": "2026-12-04T10:41:06Z",
   "failed": [],
   "items": [
     {
@@ -14,7 +14,7 @@
     {
       "source": "isc",
       "label": "sans isc",
-      "title": "?Yes!?: A Look, a Nod, and a Nudge to Dig Deeper",
+      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper",
       "url": "https://isc.sans.edu/diary/rss/33568",
       "date": "2026-12-03",
       "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving…"
@@ -42,6 +42,14 @@
       "url": "https://blog.talosintelligence.com/the-good-chocolate/",
       "date": "2026-12-03",
       "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that…"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "date": "2026-12-03",
+      "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways."
     },
     {
       "source": "elastic",
@@ -74,14 +82,6 @@
       "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
       "date": "2026-12-02",
       "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands."
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "Perspectives on the Cryptographic Threat Horizon",
-      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-      "date": "2026-12-02",
-      "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential."
     },
     {
       "source": "elastic",
