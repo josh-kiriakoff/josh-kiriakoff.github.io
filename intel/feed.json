@@ -1,15 +1,47 @@
 {
-  "updated": "2026-12-04T10:41:06Z",
-  "checked": "2026-12-04T10:41:06Z",
+  "updated": "2026-12-05T02:55:42Z",
+  "checked": "2026-12-05T02:55:42Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability (CVE-2026-87887)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-      "date": "2026-12-03",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "date": "2026-12-04",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (CVE-2026-80326)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "date": "2026-12-04",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "date": "2026-12-04",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted…"
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "Four AWS containment workflows that run on one analyst approval",
+      "url": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+      "date": "2026-12-04",
+      "summary": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS…"
+    },
+    {
+      "source": "checkpoint",
+      "label": "check point",
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+      "date": "2026-12-04",
+      "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users…"
     },
     {
       "source": "isc",
@@ -18,14 +50,6 @@
       "url": "https://isc.sans.edu/diary/rss/33568",
       "date": "2026-12-03",
       "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "date": "2026-12-03",
-      "summary": "&#;x26;#;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#;x26;#;39;s Degree in Applied Cybersecurity (BACS) program &#;x26;#;x5b;1]."
     },
     {
       "source": "talos",
@@ -84,36 +108,12 @@
       "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands."
     },
     {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
-      "url": "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows",
-      "date": "2026-12-02",
-      "summary": "A weekly Elastic Workflow now handles our detection rule tuning, scoring every rule for noise, volume and silence. The noisiest rules surface before an analyst ever asks us to look."
-    },
-    {
       "source": "sentinel",
       "label": "sentinellabs",
       "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
       "date": "2026-12-02",
       "summary": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China."
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "date": "2026-12-01",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity."
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "30th November – Threat Intelligence Report",
-      "url": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
-      "date": "2026-11-30",
-      "summary": "The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially…"
     },
     {
       "source": "gti",
