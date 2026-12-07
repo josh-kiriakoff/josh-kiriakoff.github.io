@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-05T02:55:42Z",
-  "checked": "2026-12-05T02:55:42Z",
-  "failed": [],
+  "updated": "2026-12-07T02:37:28Z",
+  "checked": "2026-12-07T02:37:28Z",
+  "failed": [
+    "acsc",
+    "acscadv"
+  ],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Wireshark 5.0.0 Released",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "date": "2026-12-06",
+      "summary": "A new major Wireshark version was released: version 5."
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -42,14 +53,6 @@
       "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
       "date": "2026-12-04",
       "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "date": "2026-12-03",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving…"
     },
     {
       "source": "talos",
