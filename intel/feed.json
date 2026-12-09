@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-08T07:08:45Z",
-  "checked": "2026-12-08T07:08:45Z",
+  "updated": "2026-12-09T05:52:28Z",
+  "checked": "2026-12-09T05:52:28Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Microsoft Patch Tuesday: December 2026",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "date": "2026-12-08",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical…"
+    },
+    {
+      "source": "talos",
+      "label": "talos",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "date": "2026-12-08",
+      "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the…"
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "Machine learning threat detection in Elastic Security",
+      "url": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
+      "date": "2026-12-08",
+      "summary": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "date": "2026-12-08",
+      "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data."
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -18,14 +50,6 @@
       "url": "https://isc.sans.edu/diary/rss/33582",
       "date": "2026-12-07",
       "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Shoulders I Have Stood Upon",
-      "url": "https://isc.sans.edu/diary/rss/33584",
-      "date": "2026-12-07",
-      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often…"
     },
     {
       "source": "unit42",
@@ -60,14 +84,6 @@
       "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…"
     },
     {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "Four AWS containment workflows that run on one analyst approval",
-      "url": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
-      "date": "2026-12-04",
-      "summary": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS…"
-    },
-    {
       "source": "checkpoint",
       "label": "check point",
       "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
@@ -82,22 +98,6 @@
       "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
       "date": "2026-12-03",
       "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services."
-    },
-    {
-      "source": "talos",
-      "label": "talos",
-      "title": "The Good Chocolate",
-      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
-      "date": "2026-12-03",
-      "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that…"
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-      "date": "2026-12-03",
-      "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices."
     },
     {
       "source": "acscadv",
