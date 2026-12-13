@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T11:11:56Z",
-  "checked": "2026-12-12T11:11:56Z",
+  "updated": "2026-12-13T09:08:18Z",
+  "checked": "2026-12-13T09:08:18Z",
   "failed": [],
   "items": [
     {
@@ -46,7 +46,7 @@
     {
       "source": "unit42",
       "label": "unit 42",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "date": "2026-12-11",
       "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance."
