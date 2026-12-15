@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-14T09:32:27Z",
-  "checked": "2026-12-14T09:32:27Z",
+  "updated": "2026-12-15T15:27:19Z",
+  "checked": "2026-12-15T15:27:19Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Apple Patches December 2026",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "date": "2026-12-15",
+      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "date": "2026-12-15",
+      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -12,12 +28,36 @@
       "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit."
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "ArtexPot: Defensive Deception",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13",
-      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is…"
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "date": "2026-12-14",
+      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
+      "url": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+      "date": "2026-12-14",
+      "summary": "A bundle-root WDL.py replaced the installed validator and ran as the MCP server user, so we took a real test AWS session and replayed it."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "date": "2026-12-14",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain…"
+    },
+    {
+      "source": "checkpoint",
+      "label": "check point",
+      "title": "14th December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+      "date": "2026-12-14",
+      "summary": "Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its…"
     },
     {
       "source": "msti",
@@ -44,36 +84,12 @@
       "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS."
     },
     {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-      "date": "2026-12-11",
-      "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance."
-    },
-    {
       "source": "elastic",
       "label": "elastic labs",
       "title": "36 hours, no isolation: Automating containment for agentic attacks",
       "url": "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection",
       "date": "2026-12-11",
       "summary": "Task identifiers like i39350_secrets and echo banners tied 15,000 Elastic Defend behavior alerts to four suspected agentic sessions, and we published the ES|QL rule that catches them."
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
-      "url": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
-      "date": "2026-12-11",
-      "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet."
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "date": "2026-12-11",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender."
     },
     {
       "source": "acsc",
@@ -92,28 +108,12 @@
       "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS…"
     },
     {
-      "source": "talos",
-      "label": "talos",
-      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-      "date": "2026-12-10",
-      "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026."
-    },
-    {
       "source": "gti",
       "label": "google ti",
       "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
       "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
       "date": "2026-12-10",
       "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and…"
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-      "url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-      "date": "2026-12-10",
-      "summary": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the…"
     },
     {
       "source": "volexity",
