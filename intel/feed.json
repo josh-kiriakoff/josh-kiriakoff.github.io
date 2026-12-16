@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-15T15:27:19Z",
-  "checked": "2026-12-15T15:27:19Z",
+  "updated": "2026-12-16T09:30:41Z",
+  "checked": "2026-12-16T09:30:41Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Who Can Pull the Plug on December 24?",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "date": "2026-12-16",
+      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "date": "2026-12-15",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (CVE-2026-142119)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "date": "2026-12-15",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data…"
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -18,14 +42,6 @@
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
       "date": "2026-12-15",
       "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML",
-      "url": "https://isc.sans.edu/diary/rss/33622",
-      "date": "2026-12-14",
-      "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit."
     },
     {
       "source": "unit42",
@@ -68,14 +84,6 @@
       "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called…"
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability (CVE-2026-140097)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "date": "2026-12-11",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…"
-    },
-    {
       "source": "talos",
       "label": "talos",
       "title": "Microsoft Releases Update to Address CVE-2026-105519",
@@ -98,14 +106,6 @@
       "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
       "date": "2026-12-11",
       "summary": "ASD’s ACSC is aware of two additional vulnerabilities impacting Microsoft web applications and recommends urgent action."
-    },
-    {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "date": "2026-12-10",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS…"
     },
     {
       "source": "gti",
