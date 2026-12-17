@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-16T09:30:41Z",
-  "checked": "2026-12-16T09:30:41Z",
+  "updated": "2026-12-17T01:48:01Z",
+  "checked": "2026-12-17T01:48:01Z",
   "failed": [],
   "items": [
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "ADOdb SQL Injection Vulnerability (CVE-2025-46337)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "date": "2026-12-16",
+      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability (CVE-2026-145705)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "date": "2026-12-16",
+      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "date": "2026-12-16",
+      "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes…"
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -12,28 +36,36 @@
       "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "date": "2026-12-15",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass…"
+      "source": "talos",
+      "label": "talos",
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "date": "2026-12-16",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience."
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (CVE-2026-142119)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "date": "2026-12-15",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data…"
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "date": "2026-12-16",
+      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent."
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Apple Patches December 2026",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "date": "2026-12-15",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+      "url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "date": "2026-12-16",
+      "summary": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers."
+    },
+    {
+      "source": "sentinel",
+      "label": "sentinellabs",
+      "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+      "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
+      "date": "2026-12-16",
+      "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI."
     },
     {
       "source": "unit42",
@@ -42,14 +74,6 @@
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
       "date": "2026-12-15",
       "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "date": "2026-12-14",
-      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data."
     },
     {
       "source": "elastic",
@@ -84,22 +108,6 @@
       "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called…"
     },
     {
-      "source": "talos",
-      "label": "talos",
-      "title": "Microsoft Releases Update to Address CVE-2026-105519",
-      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-      "date": "2026-12-11",
-      "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS."
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "36 hours, no isolation: Automating containment for agentic attacks",
-      "url": "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection",
-      "date": "2026-12-11",
-      "summary": "Task identifiers like i39350_secrets and echo banners tied 15,000 Elastic Defend behavior alerts to four suspected agentic sessions, and we published the ES|QL rule that catches them."
-    },
-    {
       "source": "acsc",
       "label": "acsc alert",
       "title": "Further critical vulnerabilities in Microsoft web applications",
@@ -130,14 +138,6 @@
       "url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
       "date": "2026-12-03",
       "summary": "Understand how AI-enabled offensive security tools are accelerating cyber intrusions and learn practical actions to strengthen your organisation's defences."
-    },
-    {
-      "source": "sentinel",
-      "label": "sentinellabs",
-      "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
-      "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
-      "date": "2026-12-02",
-      "summary": "Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China."
     },
     {
       "source": "cisa",
