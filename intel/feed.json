@@ -1,23 +1,55 @@
 {
-  "updated": "2026-12-17T01:48:01Z",
-  "checked": "2026-12-17T01:48:01Z",
+  "updated": "2026-12-18T00:42:52Z",
+  "checked": "2026-12-18T00:42:52Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "ADOdb SQL Injection Vulnerability (CVE-2025-46337)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "date": "2026-12-16",
-      "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected…"
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "date": "2026-12-17",
+      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands…"
     },
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Microsoft Windows Out-of-bounds Read Vulnerability (CVE-2026-145705)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "date": "2026-12-16",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVE-2026-133146)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "date": "2026-12-17",
+      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary]",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "date": "2026-12-17",
+      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
+    },
+    {
+      "source": "talos",
+      "label": "talos",
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "date": "2026-12-17",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+      "url": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+      "date": "2026-12-17",
+      "summary": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you…"
+    },
+    {
+      "source": "acsc",
+      "label": "acsc alert",
+      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+      "date": "2026-12-17",
+      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers."
     },
     {
       "source": "isc",
@@ -26,14 +58,6 @@
       "url": "https://isc.sans.edu/diary/rss/33632",
       "date": "2026-12-16",
       "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Who Can Pull the Plug on December 24?",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "date": "2026-12-16",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
     },
     {
       "source": "talos",
@@ -76,14 +100,6 @@
       "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
     },
     {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
-      "url": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
-      "date": "2026-12-14",
-      "summary": "A bundle-root WDL.py replaced the installed validator and ran as the MCP server user, so we took a real test AWS session and replayed it."
-    },
-    {
       "source": "msti",
       "label": "microsoft ti",
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -98,22 +114,6 @@
       "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
       "date": "2026-12-14",
       "summary": "Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its…"
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "date": "2026-12-12",
-      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called…"
-    },
-    {
-      "source": "acsc",
-      "label": "acsc alert",
-      "title": "Further critical vulnerabilities in Microsoft web applications",
-      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
-      "date": "2026-12-11",
-      "summary": "ASD’s ACSC is aware of two additional vulnerabilities impacting Microsoft web applications and recommends urgent action."
     },
     {
       "source": "gti",
