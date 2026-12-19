@@ -1,23 +1,47 @@
 {
-  "updated": "2026-12-18T00:42:52Z",
-  "checked": "2026-12-18T00:42:52Z",
+  "updated": "2026-12-19T00:36:52Z",
+  "checked": "2026-12-19T00:36:52Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "date": "2026-12-17",
-      "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands…"
+      "title": "Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "date": "2026-12-18",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
     },
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVE-2026-133146)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "date": "2026-12-17",
-      "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The…"
+      "title": "Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-155112)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "date": "2026-12-18",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Proactive Leadership Communication as Part of Incident Management",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "date": "2026-12-18",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee…"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "date": "2026-12-18",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+      "date": "2026-12-18",
+      "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732."
     },
     {
       "source": "isc",
@@ -52,14 +76,6 @@
       "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers."
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "date": "2026-12-16",
-      "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes…"
-    },
-    {
       "source": "talos",
       "label": "talos",
       "title": "Bridging PR and cyber research with Blake Thompson Heuer",
@@ -76,28 +92,12 @@
       "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent."
     },
     {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-      "url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-      "date": "2026-12-16",
-      "summary": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers."
-    },
-    {
       "source": "sentinel",
       "label": "sentinellabs",
       "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
       "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
       "date": "2026-12-16",
       "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI."
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "date": "2026-12-15",
-      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
     },
     {
       "source": "msti",
