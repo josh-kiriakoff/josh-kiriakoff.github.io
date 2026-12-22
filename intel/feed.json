@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-19T00:36:52Z",
-  "checked": "2026-12-19T00:36:52Z",
+  "updated": "2026-12-22T02:42:30Z",
+  "checked": "2026-12-22T02:42:30Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary]",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "date": "2026-12-21",
+      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "date": "2026-12-21",
+      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "date": "2026-12-21",
+      "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure."
+    },
+    {
+      "source": "checkpoint",
+      "label": "check point",
+      "title": "21st December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+      "date": "2026-12-21",
+      "summary": "The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to…"
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -44,14 +76,6 @@
       "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732."
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary]",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "date": "2026-12-17",
-      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
       "source": "talos",
       "label": "talos",
       "title": "Pour one out for our incident response friends",
@@ -84,14 +108,6 @@
       "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience."
     },
     {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "The Future of OAuth Threats",
-      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-      "date": "2026-12-16",
-      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent."
-    },
-    {
       "source": "sentinel",
       "label": "sentinellabs",
       "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
@@ -100,20 +116,12 @@
       "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI."
     },
     {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source": "dfir",
+      "label": "dfir report",
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
       "date": "2026-12-14",
-      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain…"
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "14th December– Threat Intelligence Report",
-      "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
-      "date": "2026-12-14",
-      "summary": "Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its…"
+      "summary": "The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while…"
     },
     {
       "source": "gti",
@@ -146,14 +154,6 @@
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
       "date": "2026-10-19",
       "summary": "This advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infrastructure across North America, South America…"
-    },
-    {
-      "source": "dfir",
-      "label": "dfir report",
-      "title": "BengalSEO Part 1: Anatomy of the Operation",
-      "url": "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/",
-      "date": "2026-08-24",
-      "summary": "In March 2026, our team identified an SEO poisoning campaign leading to malware deployment…"
     },
     {
       "source": "redcanary",
