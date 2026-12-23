@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-22T02:42:30Z",
-  "checked": "2026-12-22T02:42:30Z",
+  "updated": "2026-12-23T01:27:12Z",
+  "checked": "2026-12-23T01:27:12Z",
   "failed": [],
   "items": [
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability (CVE-2026-145459)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "date": "2026-12-22",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability (CVE-2026-138442)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "date": "2026-12-22",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "date": "2026-12-22",
+      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid…"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "date": "2026-12-22",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+      "url": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
+      "date": "2026-12-22",
+      "summary": "Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress."
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -36,38 +76,6 @@
       "summary": "The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to…"
     },
     {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Acronis Backup Improper Authorization Vulnerability (CVE-2026-152070)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "date": "2026-12-18",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
-    },
-    {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-155112)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-      "date": "2026-12-18",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Proactive Leadership Communication as Part of Incident Management",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "date": "2026-12-18",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee…"
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-      "date": "2026-12-18",
-      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them."
-    },
-    {
       "source": "elastic",
       "label": "elastic labs",
       "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
@@ -82,14 +90,6 @@
       "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
       "date": "2026-12-17",
       "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "Agentic telemetry is evolving; are your security detections keeping up?",
-      "url": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
-      "date": "2026-12-17",
-      "summary": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you…"
     },
     {
       "source": "acsc",
