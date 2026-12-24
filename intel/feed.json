@@ -1,23 +1,63 @@
 {
-  "updated": "2026-12-23T01:27:12Z",
-  "checked": "2026-12-23T01:27:12Z",
+  "updated": "2026-12-24T01:31:31Z",
+  "checked": "2026-12-24T01:31:31Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability (CVE-2026-145459)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-      "date": "2026-12-22",
-      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (CVE-2026-156442)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "date": "2026-12-23",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…"
     },
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability (CVE-2026-138442)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "date": "2026-12-22",
-      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and…"
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability (CVE-2026-144980)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "date": "2026-12-23",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Wireshark's Process Metadata Capture",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "date": "2026-12-23",
+      "summary": "Wireshark has a new feature: process metadata capture."
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "date": "2026-12-23",
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "date": "2026-12-23",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes."
+    },
+    {
+      "source": "msti",
+      "label": "microsoft ti",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "date": "2026-12-23",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps."
+    },
+    {
+      "source": "acsc",
+      "label": "acsc alert",
+      "title": "Scammers impersonating the ASD's ACSC",
+      "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+      "date": "2026-12-23",
+      "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information."
     },
     {
       "source": "isc",
@@ -44,30 +84,6 @@
       "summary": "Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress."
     },
     {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary]",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "date": "2026-12-21",
-      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-      "date": "2026-12-21",
-      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies."
-    },
-    {
-      "source": "msti",
-      "label": "microsoft ti",
-      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-      "date": "2026-12-21",
-      "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure."
-    },
-    {
       "source": "checkpoint",
       "label": "check point",
       "title": "21st December– Threat Intelligence Report",
@@ -90,22 +106,6 @@
       "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
       "date": "2026-12-17",
       "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
-    },
-    {
-      "source": "acsc",
-      "label": "acsc alert",
-      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-      "date": "2026-12-17",
-      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers."
-    },
-    {
-      "source": "talos",
-      "label": "talos",
-      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-      "date": "2026-12-16",
-      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience."
     },
     {
       "source": "sentinel",
