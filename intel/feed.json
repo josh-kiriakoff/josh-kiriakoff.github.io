@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-24T01:31:31Z",
-  "checked": "2026-12-24T01:31:31Z",
+  "updated": "2026-12-26T01:15:42Z",
+  "checked": "2026-12-26T01:15:42Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Wireshark's Distribution Feature",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "date": "2026-12-25",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics."
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -58,14 +66,6 @@
       "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
       "date": "2026-12-23",
       "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information."
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "date": "2026-12-22",
-      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid…"
     },
     {
       "source": "unit42",
