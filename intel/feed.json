@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26T01:15:42Z",
-  "checked": "2026-12-26T01:15:42Z",
+  "updated": "2026-12-28T01:16:43Z",
+  "checked": "2026-12-28T01:16:43Z",
   "failed": [],
   "items": [
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Wireshark 5.0.1 Released",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "date": "2026-12-27",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -26,14 +34,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
       "date": "2026-12-23",
       "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Wireshark's Process Metadata Capture",
-      "url": "https://isc.sans.edu/diary/rss/33650",
-      "date": "2026-12-23",
-      "summary": "Wireshark has a new feature: process metadata capture."
     },
     {
       "source": "unit42",
