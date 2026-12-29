@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-28T01:16:43Z",
-  "checked": "2026-12-28T01:16:43Z",
+  "updated": "2026-12-29T03:44:34Z",
+  "checked": "2026-12-29T03:44:34Z",
   "failed": [],
   "items": [
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "date": "2026-12-28",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application…"
+    },
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "date": "2026-12-28",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "date": "2026-12-28",
+      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse."
+    },
+    {
+      "source": "elastic",
+      "label": "elastic labs",
+      "title": "How we traced an AWS intrusion to three CyberStrikeAI hosts",
+      "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure",
+      "date": "2026-12-28",
+      "summary": "One IP reported for EC2 user-data enumeration led us to three Hong Kong hosts running CyberStrikeAI, ARTEX, and PentAGI. See how SSH keys, HTML hashes, and passive DNS linked them once we set aside framework defaults."
+    },
+    {
+      "source": "checkpoint",
+      "label": "check point",
+      "title": "28th December– Threat Intelligence Report",
+      "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
+      "date": "2026-12-28",
+      "summary": "Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure but said…"
+    },
     {
       "source": "isc",
       "label": "sans isc",
@@ -18,22 +58,6 @@
       "url": "https://isc.sans.edu/diary/rss/33654",
       "date": "2026-12-25",
       "summary": "Wireshark has a new, nifty feature: distribution statistics."
-    },
-    {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability (CVE-2026-156442)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-      "date": "2026-12-23",
-      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…"
-    },
-    {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability (CVE-2026-144980)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-      "date": "2026-12-23",
-      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
     },
     {
       "source": "unit42",
@@ -68,36 +92,12 @@
       "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information."
     },
     {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "date": "2026-12-22",
-      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers."
-    },
-    {
       "source": "elastic",
       "label": "elastic labs",
       "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
       "url": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
       "date": "2026-12-22",
       "summary": "Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress."
-    },
-    {
-      "source": "checkpoint",
-      "label": "check point",
-      "title": "21st December– Threat Intelligence Report",
-      "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
-      "date": "2026-12-21",
-      "summary": "The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to…"
-    },
-    {
-      "source": "elastic",
-      "label": "elastic labs",
-      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
-      "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
-      "date": "2026-12-18",
-      "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732."
     },
     {
       "source": "talos",
