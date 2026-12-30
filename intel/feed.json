@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-29T03:44:34Z",
-  "checked": "2026-12-29T03:44:34Z",
+  "updated": "2026-12-30T01:54:05Z",
+  "checked": "2026-12-30T01:54:05Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability (CVE-2026-155261)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-      "date": "2026-12-28",
-      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application…"
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability (CVE-2026-149358)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "date": "2026-12-29",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account…"
     },
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-      "date": "2026-12-28",
-      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (CVE-2020-15175)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "date": "2026-12-29",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary]",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "date": "2026-12-29",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
     },
     {
       "source": "unit42",
@@ -50,14 +58,6 @@
       "url": "https://isc.sans.edu/diary/rss/33656",
       "date": "2026-12-27",
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Wireshark's Distribution Feature",
-      "url": "https://isc.sans.edu/diary/rss/33654",
-      "date": "2026-12-25",
-      "summary": "Wireshark has a new, nifty feature: distribution statistics."
     },
     {
       "source": "unit42",
