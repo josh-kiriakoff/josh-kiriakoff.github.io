@@ -1,23 +1,39 @@
 {
-  "updated": "2026-12-30T01:54:05Z",
-  "checked": "2026-12-30T01:54:05Z",
+  "updated": "2026-12-31T01:44:45Z",
+  "checked": "2026-12-31T01:44:45Z",
   "failed": [],
   "items": [
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability (CVE-2026-149358)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-      "date": "2026-12-29",
-      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account…"
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability (CVE-2026-149566)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "date": "2026-12-30",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on…"
     },
     {
       "source": "kev",
       "label": "cisa kev",
-      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability (CVE-2020-15175)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-      "date": "2026-12-29",
-      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess…"
+      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability (CVE-2026-160619)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "date": "2026-12-30",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "People Remember how you Make them Feel",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "date": "2026-12-30",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+      "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+      "date": "2026-12-30",
+      "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits."
     },
     {
       "source": "isc",
@@ -50,22 +66,6 @@
       "url": "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/",
       "date": "2026-12-28",
       "summary": "Cryptocurrency exchange Coinbase confirmed that attackers exploited a platform bug to steal corporate funds. The theft was estimated at $85.6 million across 40 wallets. Coinbase did not confirm that figure but said…"
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Wireshark 5.0.1 Released",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "date": "2026-12-27",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "2026 Wrapped: Unit 42 Insights Edition",
-      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-      "date": "2026-12-23",
-      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027."
     },
     {
       "source": "msti",
