@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-31T01:44:45Z",
-  "checked": "2026-12-31T01:44:45Z",
+  "updated": "2027-01-01T01:55:45Z",
+  "checked": "2027-01-01T01:55:45Z",
   "failed": [],
   "items": [
+    {
+      "source": "kev",
+      "label": "cisa kev",
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-160777)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "date": "2026-12-31",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import…"
+    },
+    {
+      "source": "isc",
+      "label": "sans isc",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "date": "2026-12-31",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain…"
+    },
+    {
+      "source": "unit42",
+      "label": "unit 42",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "date": "2026-12-31",
+      "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale."
+    },
     {
       "source": "kev",
       "label": "cisa kev",
@@ -10,14 +34,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
       "date": "2026-12-30",
       "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on…"
-    },
-    {
-      "source": "kev",
-      "label": "cisa kev",
-      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability (CVE-2026-160619)",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-      "date": "2026-12-30",
-      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
     },
     {
       "source": "isc",
@@ -34,22 +50,6 @@
       "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
       "date": "2026-12-30",
       "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits."
-    },
-    {
-      "source": "isc",
-      "label": "sans isc",
-      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary]",
-      "url": "https://isc.sans.edu/diary/rss/33658",
-      "date": "2026-12-29",
-      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
-      "source": "unit42",
-      "label": "unit 42",
-      "title": "Abuse With RMMs: The Needle in a Haystack",
-      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
-      "date": "2026-12-28",
-      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse."
     },
     {
       "source": "elastic",
